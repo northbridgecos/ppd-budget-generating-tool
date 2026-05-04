@@ -39,7 +39,7 @@ Processes locally on your machine. No data is shared outside of your local envir
 3. Navigate to the folder  
 `cd ppd-budget-generating-tool`
 4. Install necessary libraries  
-`pip install pandas`
+`pip install pandas xlsxwriter`
 or
 `pip install -r requirements.txt`
 5. Run the application  
